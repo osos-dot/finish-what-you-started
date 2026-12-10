@@ -1,0 +1,20 @@
+{
+  "name": "finish-what-you-started-tools",
+  "interface": {
+    "displayName": "Finish What You Started"
+  },
+  "plugins": [
+    {
+      "name": "finish-what-you-started",
+      "source": {
+        "source": "local",
+        "path": "./plugins/finish-what-you-started"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

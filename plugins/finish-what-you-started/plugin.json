@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "finish-what-you-started",
+  "version": "2.0.0",
+  "description": "Start a new AI-assisted project and keep it on track from the first prompt to the finish line.",
+  "author": {
+    "name": "Omri Sigelman"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Finish What You Started",
+        "shortDescription": "Keep AI projects on track",
+        "longDescription": "Start a new project with AI and keep the original goal in view. Finish What You Started (FWYS) helps you choose a direction, approve a plan, verify delivery, and learn what to do next. Use Start FWYS with a new project idea or Resume FWYS with a checkpoint from a project you started with the skill.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Start FWYS — Help me plan a new project."
+        ],
+        "logo": "./assets/fwys-icon-target.png",
+        "composerIcon": "./assets/fwys-icon-target.png"
+      }
+    }
+  }
+}
